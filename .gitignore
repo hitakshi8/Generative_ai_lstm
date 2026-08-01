@@ -1,0 +1,4 @@
+venv/
+model.keras
+__pycache__/
+*.pyc
